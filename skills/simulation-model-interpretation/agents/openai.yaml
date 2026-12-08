@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Model Interpretation"
+  short_description: "Trace parameters into active model behavior"
+  default_prompt: "Use $simulation-model-interpretation to explain how these parameters affect the current model."

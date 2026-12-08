@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Experiment Design"
+  short_description: "Design controlled simulation experiments"
+  default_prompt: "Use $simulation-experiment-design to plan a controlled comparison with clear decision criteria."

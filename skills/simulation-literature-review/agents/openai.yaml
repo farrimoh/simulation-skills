@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Literature Review"
+  short_description: "Compare simulation papers and mechanisms"
+  default_prompt: "Use $simulation-literature-review to compare these papers and identify testable model assumptions."

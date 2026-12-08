@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Evidence Review"
+  short_description: "Assess simulation outcomes and uncertainty"
+  default_prompt: "Use $simulation-evidence-review to compare these outputs and recommend the next experiment."

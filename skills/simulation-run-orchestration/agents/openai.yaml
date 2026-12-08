@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Run Orchestration"
+  short_description: "Run simulations with reproducible provenance"
+  default_prompt: "Use $simulation-run-orchestration to execute this run plan using the existing workflow."

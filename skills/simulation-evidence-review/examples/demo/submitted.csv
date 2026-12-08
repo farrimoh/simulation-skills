@@ -1,0 +1,4 @@
+trial_id,learning_rate,loss
+trial-a,0.01,nan
+trial-b,0.02,0.12
+trial-c,0.04,0.27

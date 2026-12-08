@@ -1,0 +1,4 @@
+seed,status,converged
+101,completed,true
+102,complete,false
+103,running,true
