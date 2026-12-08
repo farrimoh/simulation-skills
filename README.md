@@ -11,16 +11,32 @@ Designed for existing simulation codebases and compatible agent environments, ra
 ## How the skills work together
 
 ```mermaid
-flowchart LR
-    literature["Review literature"] --> model["Interpret the model"]
-    model --> design["Design experiments"]
-    design --> runs["Execute and monitor runs"]
-    runs --> evidence["Review evidence"]
+---
+config:
+  htmlLabels: false
+---
+flowchart TD
+    literature("`**01 Literature review**
+    What is known? What remains unresolved?`")
+    model("`**02 Model interpretation**
+    How does the simulator represent the physics?`")
+    design("`**03 Experiment design**
+    What should we test, control and measure?`")
+    runs("`**04 Run orchestration**
+    Execute approved experiments with provenance.`")
+    evidence("`**05 Evidence review**
+    What do the results actually support?`")
+
+    literature --> model --> design --> runs --> evidence
     evidence -.-> design
+
+    classDef stage fill:#f2f4f7,stroke:#9aa5b9,color:#17191c,stroke-width:1.5px;
+    class literature,model,design,runs,evidence stage;
+    linkStyle 4 stroke:#5377cb,stroke-width:2px,stroke-dasharray:5 4;
 ```
 
-The diagram shows one way to use the skills together. Each skill can also be
-used independently.
+Conceptual scientific workflow. Use the skills independently or combine them
+as the study requires.
 
 | Skill | Use it for |
 | --- | --- |
