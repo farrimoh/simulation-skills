@@ -2,11 +2,11 @@
 
 Reusable AI agent skills for scientific computing and computational research.
 
-Scientific simulation work depends on understanding model assumptions, tracing
-parameters into code, designing controlled experiments, and preserving a record
-of what actually ran. Simulation Skills gives agents five modular workflows for
-that work, from reviewing literature to assessing results. The skills work with
-existing simulation codebases and leave scientific judgment with the researcher.
+Coding agents can read code, execute simulations, and analyze outputs. Scientific research, however, requires additional discipline: understanding model assumptions, tracing parameter definitions, designing controlled experiments, preserving provenance, and distinguishing observations from scientific conclusions.
+
+Simulation Skills provides five modular, simulator-agnostic skills that guide AI agents through these tasks while keeping scientific judgment with the researcher.
+
+Designed for existing simulation codebases and compatible agent environments, rather than requiring a new simulation engine or agent harness.
 
 ## How the skills work together
 
